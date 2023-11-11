@@ -6,7 +6,7 @@ Include at least one block diagram showing all hardware components and interacti
 ### Goals
 
 ### Motivation
-The motivation for this project is to work on MQTT applications embedded in a Linux build.
+The motivation for this project is to learn and experiment with MQTT applications embedded in a Linux build.
 
 # Target Build System
 The Buildroot build system will be used for this project.
@@ -42,6 +42,8 @@ We request X additional repositories for application Y and Z.
 TBD: Fill in this section for group projects, delete it for individual projects
 
 ## Team project members:
+1. Chandana Challa
+2. Amey More
 
 TBD: list members.  List high level role in the project for each member
 
