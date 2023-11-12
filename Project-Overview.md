@@ -1,4 +1,5 @@
 # Overview
+This project aim is to build a Health Monitoring system which will be used to track the health status of an individual in an regular day-to-day life and report the health data to the device (ex: mobile phone) which can be used to analyze health condition and alert the individual or subscribed users (like family members). Another application use-case is to track the health status of the patient in the hospital and report data to server like doctors device or hospital staff and alert the hospital staff members above patient condition.
 In this project, we will be gathering the temperature and heart rate measurements from one device and communicating them to a central device. The central device will keep track of the data sent and will set some thresholds for each parameter received. If any parameter crosses a threshold it will create an alert with the help of an LED or a buzzer.
 
 ### Goals
@@ -21,6 +22,7 @@ The project uses two Raspberry Pi 3 Model B boards, one temperature sensor, and 
 
 # Open Source Projects Used
 * [MQTT](https://eclipse.dev/paho/)
+* Will add to this list as project progress
 
 # Previously Discussed Content
 * [Buildroot-base](https://github.com/cu-ecen-aeld/buildroot-assignments-base) - Creating Buildroot build as used for assignment 4 & 5.
@@ -46,11 +48,11 @@ Not Applicable
 This project is being done in a group of 2.
 
 ## Team project members:
-1. Chandana Challa <chch7974@colorado.edu>
+1. Chandana Challa (chch7974@colorado.edu) - Embedded Firmware Engineer
    * Boot-up Raspberry Pi Server Application with Buildroot.
    * Interface temperature sensor.
    * Implement MQTT Server and transfer data.
-2. Amey More <ammo6183@colorado.edu>
+2. Amey More (ammo6183@colorado.edu) - Embedded Firmware Engineer
    * Boot-up Raspberry Pi Client Application with Buildroot.
    * Interface pulse rate sensor.
    * Implement MQTT Client and transfer data.
