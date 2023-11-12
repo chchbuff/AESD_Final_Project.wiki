@@ -30,6 +30,7 @@ The project uses two Raspberry Pi 3 Model B boards, one temperature sensor, and 
 * Interfacing sensors.
 * Developing MQTT applications.
 * I2C Driver.
+* GPIO Driver.
 
 # Shared Material
 Not Applicable
