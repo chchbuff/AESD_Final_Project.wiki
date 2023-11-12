@@ -8,7 +8,7 @@ In this project, we will be gathering the temperature and heart rate measurement
 * Interfacing sensors and exploring device drivers required for different interfaces.
 
 ### Motivation
-The motivation for this project is to learn and develop a Linux build with MQTT applications. We aim to explore communication protocols in Linux build and transfer data with the help of interfaced sensors. This will help us develop a deeper understanding of MQTT applications.
+The motivation for this project is to learn and develop a custom Linux build with MQTT applications. We aim to explore communication protocols in Linux build and transfer data with the help of interfaced sensors. This will help us develop a deeper understanding of MQTT applications.
 
 ### Block Diagram
 ![](https://github.com/chchbuff/AESD_Final_Project/blob/main/images/project_block_diagram.png)
@@ -24,7 +24,8 @@ The project uses two Raspberry Pi 3 Model B boards, one temperature sensor, and 
 
 # Previously Discussed Content
 * [Buildroot-base](https://github.com/cu-ecen-aeld/buildroot-assignments-base) - Creating Buildroot build as used for assignment 4 & 5.
-* Using character driver concepts for creation and usage.
+* Using Character driver concepts for interacting with devices.
+* Timer and Scripting Concepts.
 
 # New Content
 * Customizing Buildroot images for Raspberry Pi.
