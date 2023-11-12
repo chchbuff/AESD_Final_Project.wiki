@@ -11,7 +11,7 @@ In this project, we will be gathering the temperature and heart rate measurement
 The motivation for this project is to learn and develop a Linux build with MQTT applications. We aim to explore communication protocols in Linux build and transfer data with the help of interfaced sensors. This will help us develop a deeper understanding of MQTT applications.
 
 ### Block Diagram
-![](images/project_block_diagram.png)
+![](https://github.com/chchbuff/AESD_Final_Project/blob/main/images/project_block_diagram.png)
 
 # Target Build System
 The Buildroot build system will be used for this project.
