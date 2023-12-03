@@ -22,7 +22,7 @@ The project uses two Raspberry Pi 3 Model B boards, one temperature sensor, and 
 
 # Open Source Projects Used
 * [MQTT](https://eclipse.dev/paho/)
-* Will add to this list as project progress
+* [TMP102](https://www.ti.com/product/TMP102)
 
 # Previously Discussed Content
 * [Buildroot-base](https://github.com/cu-ecen-aeld/buildroot-assignments-base) - Creating Buildroot build as used for assignment 4 & 5.
