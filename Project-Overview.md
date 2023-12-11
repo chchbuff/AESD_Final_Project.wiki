@@ -60,5 +60,5 @@ This project is being done in a group of 2.
 # Schedule Page
 Project Schedule is [HERE](https://github.com/users/chchbuff/projects/3/views/1]).
 
-# Student Demo Videos
+# Student Video Demos
 - Chandana Challa demo video wiki page is [HERE](https://github.com/chchbuff/AESD_Final_Project/wiki/Chandana-Challa's-Final-Project-Video).
