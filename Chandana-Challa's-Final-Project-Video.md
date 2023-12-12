@@ -1,6 +1,6 @@
 # Overview
 
-This page provide's an overview of Chandana Challa's contribution to the AESD Final Project Health Monitoring System, done in collaboration with Amey More.
+This page provide's an overview of Chandana Challa's contribution to the AESD Final Project - Health Monitoring System, done in collaboration with Amey More.
 
 
 # Video Outline
