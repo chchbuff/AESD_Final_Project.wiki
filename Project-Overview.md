@@ -62,3 +62,4 @@ Project Schedule is [HERE](https://github.com/users/chchbuff/projects/3/views/1]
 
 # Student Video Demos
 - Chandana Challa demo video wiki page is [HERE](https://github.com/chchbuff/AESD_Final_Project/wiki/Chandana-Challa's-Final-Project-Video).
+- Amey More demo video wiki page is [HERE](https://github.com/chchbuff/AESD_Final_Project/wiki/Amey-More's-Final-Project-Video).
